@@ -14,7 +14,7 @@ local CONFIG = {
     -- Tempel direct/raw link media di antara tanda kutip.
     -- Boleh dikosongkan: script akan cari file di folder workspace executor
     -- (background.webm / background.mp4 dan logo.png / logo.jpg / logo.jpeg)
-    VIDEO_URL = "",
+    VIDEO_URL = "https://github.com/muhammadibnutamiyez-dotcom/nuxzzuniversal/blob/main/background.webm",
     LOGO_URL  = "",
 }
 
